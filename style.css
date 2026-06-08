@@ -8,7 +8,7 @@ html{
     scroll-behavior: smooth;
 }
 :root{
-    --background: #000;
+    --background:#ff66cc;
     --text-color:#fff;
     --title-color:#fff;
 }
